@@ -84,6 +84,12 @@ two-person podcast cut, interview cut, Forbes Podcast cut, AI/science explainer)
 - Run the `edit-analyst` agent after a feedback round, when new statistics arrive, and before planning a new video. Apply its proposed rule changes only after the owner approves them.
 - Never put metrics or feedback quotes into this public repo.
 
+## Using other style skills (talking-head-edit-style by Sergienko)
+`talking-head-edit-style` is installed as a source of **techniques**, not as the owner's style. Where it conflicts with this file, this file wins:
+- it says no zoom and no end cards, white lowercase captions, Helvetica/Heading Now, navy + amber (#E8A048) themes — the owner uses Montserrat, gold #E8C894, gentle push-ins, sentence-case captions and an end card with the ЦМЭиК logo;
+- it puts music at about −26 LUFS under the voice — fine to follow, the owner only asked that music never competes with the voice.
+Worth borrowing (still check with the owner when it changes the look): retake detection by comparing phrases (MFCC similarity) when Whisper merges takes; Robust Video Matting for a cleaner person mask; Instagram safe zone (top 250 px, bottom 420 px, right ~130 px in the lower half, sides 65 px); storyboard stills before rendering; checking the finished cut by transcribing it again; deep, soft sound effects on graphic moves.
+
 ## Corrections (owner's feedback, newest last)
 
 ### 2026-12-12 — feedback on draft_v1 / draft_v2 (nanoplastic & ageing video)

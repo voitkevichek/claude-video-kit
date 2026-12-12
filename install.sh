@@ -33,6 +33,11 @@ cp "$KIT/skills/whisper-transcribe/SKILL.md" "$SK/whisper-transcribe/SKILL.md"
 
 # Owner's editing style and recorded corrections (keep the live copy in the kit repo)
 ln -sfn "$KIT/skills/video-edit-style" "$SK/video-edit-style"
+# talking-head-edit-style skill (github.com/nettcom8-ui/reels-by-sergienko), fetched from its repo
+SRC="$HOME/.claude/skill-sources/reels-by-sergienko"
+if [ -d "$SRC/.git" ]; then git -C "$SRC" pull -q --ff-only || true
+else mkdir -p "$(dirname "$SRC")"; GIT_LFS_SKIP_SMUDGE=1 git clone -q --depth 1 https://github.com/nettcom8-ui/reels-by-sergienko "$SRC" || true; fi
+[ -d "$SRC/talking-head-edit-style" ] && ln -sfn "$SRC/talking-head-edit-style" "$SK/talking-head-edit-style"
 # agents (edit-analyst)
 mkdir -p "$HOME/.claude/agents"
 for f in "$KIT"/agents/*.md; do ln -sfn "$f" "$HOME/.claude/agents/$(basename "$f")"; done
