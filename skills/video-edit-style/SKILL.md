@@ -77,6 +77,13 @@ two-person podcast cut, interview cut, Forbes Podcast cut, AI/science explainer)
 4. Prefer vertical or easily croppable shots, calm and premium-looking (slow camera moves, natural light),
    no stock clichés (people pointing at screens, cheesy smiles). Grade B-roll to sit with the main footage.
 
+## Video journal and the edit-analyst agent
+- Every video has a card in the private repo `voitkevichek/claude-video-journal` (`videos/*.md`): source range, hook, timeline of devices with seconds, each version, the owner's feedback **verbatim**, what was approved / rejected.
+- After sending a version, update the card. After the owner's feedback, add it verbatim and mark approved / rejected. When the owner sends Instagram statistics, save them in `metrics/` from `metrics/_template.md`.
+- In a new session, attach the journal first (add_repo with push access, clone to `~/claude-video-journal`).
+- Run the `edit-analyst` agent after a feedback round, when new statistics arrive, and before planning a new video. Apply its proposed rule changes only after the owner approves them.
+- Never put metrics or feedback quotes into this public repo.
+
 ## Corrections (owner's feedback, newest last)
 
 ### 2026-12-12 — feedback on draft_v1 / draft_v2 (nanoplastic & ageing video)

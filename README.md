@@ -27,3 +27,7 @@
 
 Окружению нужен доступ к Hugging Face для моделей Whisper:
 `huggingface.co`, `cas-bridge.xethub.hf.co`, `cdn-lfs.hf.co`, `cas-server.xethub.hf.co`, `transfer.xethub.hf.co`, `us.aws.cdn.hf.co`.
+
+## Агент-аналитик монтажа
+
+`agents/edit-analyst.md` — агент, который читает приватный журнал роликов (`voitkevichek/claude-video-journal`) и правила `video-edit-style` и находит: повторяющиеся ошибки, что владелец одобряет, что удерживает зрителей (по статистике Instagram). Установщик кладёт его в `~/.claude/agents`.

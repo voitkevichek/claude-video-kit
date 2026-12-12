@@ -33,6 +33,9 @@ cp "$KIT/skills/whisper-transcribe/SKILL.md" "$SK/whisper-transcribe/SKILL.md"
 
 # Owner's editing style and recorded corrections (keep the live copy in the kit repo)
 ln -sfn "$KIT/skills/video-edit-style" "$SK/video-edit-style"
+# agents (edit-analyst)
+mkdir -p "$HOME/.claude/agents"
+for f in "$KIT"/agents/*.md; do ln -sfn "$f" "$HOME/.claude/agents/$(basename "$f")"; done
 
 # ---------------------------------------------------------------------------
 log "Montserrat font (brand font, SIL Open Font License)"
