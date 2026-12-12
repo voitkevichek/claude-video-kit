@@ -35,6 +35,17 @@ cp "$KIT/skills/whisper-transcribe/SKILL.md" "$SK/whisper-transcribe/SKILL.md"
 ln -sfn "$KIT/skills/video-edit-style" "$SK/video-edit-style"
 
 # ---------------------------------------------------------------------------
+log "Montserrat font (brand font, SIL Open Font License)"
+FD="$HOME/.local/share/fonts/montserrat"
+mkdir -p "$FD"
+GF=https://raw.githubusercontent.com/google/fonts/main/ofl/montserrat
+for f in "Montserrat[wght].ttf" "Montserrat-Italic[wght].ttf" OFL.txt; do
+  enc="$(echo "$f" | sed 's/\[/%5B/; s/\]/%5D/')"
+  [ -s "$FD/$f" ] || curl -sSfL -o "$FD/$f" "$GF/$enc" || true
+done
+fc-cache -f >/dev/null 2>&1 || true
+
+# ---------------------------------------------------------------------------
 log "claude-shorts (long video -> vertical shorts)"
 S="$SK/shorts"
 if clone https://github.com/AgriciDaniel/claude-shorts.git "$S"; then

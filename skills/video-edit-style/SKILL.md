@@ -52,16 +52,17 @@ two-person podcast cut, interview cut, Forbes Podcast cut, AI/science explainer)
 
 ## Brand (from owner's feedback, 2026-12-12)
 
-- **Headlines:** Gilroy ExtraBold, ALL CAPS.
-- **Longer supporting text** (anything besides headlines and captions, when there is a lot of it): Gilroy Medium.
-- **Captions:** Gilroy ExtraBold, ALL CAPS, 2 lines max, centered: white `#FCFCFC` text, the
+- **Font: Montserrat** (owner's choice, 2026-12-12; free, SIL OFL, installed by install.sh into
+  `~/.local/share/fonts/montserrat`, family name `Montserrat`, variable weight).
+- **Headlines:** Montserrat ExtraBold (800), ALL CAPS.
+- **Longer supporting text** (anything besides headlines and captions, when there is a lot of it): Montserrat Medium (500).
+- **Captions:** Montserrat ExtraBold (800), ALL CAPS, 2 lines max, centered: white `#FCFCFC` text, the
   highlighted words in warm sand-gold `#E8C894`.
 - **Text shadow** (captions and headlines): soft dark drop shadow, no outline, no box:
   `0 4px 18px rgba(0,0,0,0.55), 0 1px 3px rgba(0,0,0,0.45)`. The text must read on any background.
 - **Palette:** white + the one gold accent + dark neutrals for panels (near-black, 60–80% opacity).
   No other bright colours. Never two different accent colours in one video.
-- Gilroy is a commercial font: use the owner's font files; never substitute silently. If the files
-  are missing, ask for them (or say which free fallback is used for a preview: Manrope ExtraBold / Medium).
+- If the font is missing, install it (install.sh step) rather than falling back to another font.
 
 ## Corrections (owner's feedback, newest last)
 
