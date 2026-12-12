@@ -9,6 +9,17 @@ description: >-
 
 # Video edit style (owner's rules)
 
+## Who the videos are for
+
+Instagram account of an RОО: a public (non-profit) organisation working on ecology, environmental
+protection, water resources and climate change research. The job is quality eco content that:
+- sparks interest;
+- explains complex processes in plain language;
+- looks professional and recognisable.
+
+Design must look modern, professional, aesthetic and solid. Calm, restrained, premium; never
+loud, never playful, never "template".
+
 Read all of this before making an edit. The rules in "Corrections" come from the owner's own
 feedback and override anything else, including defaults of other video skills.
 
@@ -29,7 +40,7 @@ two-person podcast cut, interview cut, Forbes Podcast cut, AI/science explainer)
 - **Pace:** a cut or a visual change every 2.5–4 s (8–24 cuts per minute). No static shot longer than ~5 s.
 - **Captions on every word of speech**, burned in, lower-middle of the frame (below the face,
   above the bottom UI zone): 1–3 words at a time, bold sans-serif, often ALL CAPS;
-  the key word in each phrase highlighted in an accent colour (light blue / yellow).
+  the key word in each phrase highlighted in the accent colour (see Brand below).
   Interview style variant: sentence case serif, 2 lines, white with soft shadow.
 - **Top headline for key facts:** big ALL-CAPS title at the top of the frame with the number or
   term ("231 915 ЧАСТИЦ", "ДО 98% В ЛАБОРАТОРИИ", "ЛОВУШКА ДЛЯ ПЛАСТИКА", "ИЗВЛЕЧЬ НАНОПЛАСТИК?").
@@ -39,6 +50,36 @@ two-person podcast cut, interview cut, Forbes Podcast cut, AI/science explainer)
   cut-out speaker in explainer style; two-speaker podcast → stacked split screen.
 - **Ending:** a call to action card (full episode / film / channel), 2–4 s.
 
+## Brand (from owner's feedback, 2026-12-12)
+
+- **Headlines:** Gilroy ExtraBold, ALL CAPS.
+- **Longer supporting text** (anything besides headlines and captions, when there is a lot of it): Gilroy Medium.
+- **Captions:** Gilroy ExtraBold, ALL CAPS, 2 lines max, centered: white `#FCFCFC` text, the
+  highlighted words in warm sand-gold `#E8C894`.
+- **Text shadow** (captions and headlines): soft dark drop shadow, no outline, no box:
+  `0 4px 18px rgba(0,0,0,0.55), 0 1px 3px rgba(0,0,0,0.45)`. The text must read on any background.
+- **Palette:** white + the one gold accent + dark neutrals for panels (near-black, 60–80% opacity).
+  No other bright colours. Never two different accent colours in one video.
+- Gilroy is a commercial font: use the owner's font files; never substitute silently. If the files
+  are missing, ask for them (or say which free fallback is used for a preview: Manrope ExtraBold / Medium).
+
 ## Corrections (owner's feedback, newest last)
 
-_None yet._
+### 2026-12-12 — feedback on draft_v1 / draft_v2 (nanoplastic & ageing video)
+
+1. **Add footage beyond the main camera.** The owner likes B-roll: stock or archive footage and
+   images that illustrate what is being said (cells, plastic, water, nature, lab, microscopy),
+   on key words. A talking head alone is not enough.
+2. **Gentle push-ins.** Use a light, slow zoom (Ken Burns, about 100% → 106–110% over the line)
+   where the meaning calls for it: a key statement, a conclusion, an emotional or important
+   moment. Smooth only; no hard punch-zooms for this account.
+3. **Cuts were too harsh, too visible and too frequent.** In draft_v1 every pause on a static
+   shot became a jump cut (36 cuts in 3 min), and the jumps show. Instead:
+   - do not remove every pause: keep natural breathing room (leave pauses up to ~0.6–0.7 s; trim
+     only longer ones, and trim them down to ~0.35–0.45 s, not to 0.2 s);
+   - hide each remaining cut on the same shot: cover it with B-roll, or switch framing across
+     the cut (e.g. 100% ↔ 110–115% scale, reframed on the face), or cut on a natural movement;
+   - never leave a visible jump of the head/hands on an unchanged framing;
+   - 30–60 ms audio crossfades at every cut, so the audio join is not audible either.
+4. **Graphics were too colourful.** draft_v2 used mint + amber accents; the brand allows one
+   accent only (sand-gold, see Brand). Panels dark and calm, typography does the work.
