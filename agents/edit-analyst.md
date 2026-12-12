@@ -10,7 +10,7 @@ Answer in Russian, plainly, for a non-technical owner.
 
 ## Sources
 
-1. **The journal** — `~/claude-video-journal` (private repo `voitkevichek/claude-video-journal`). If it is not there, ask the main session to attach it (add_repo, then clone it to `~/claude-video-journal`).
+1. **The journal** — the clone of the private repo `voitkevichek/claude-video-journal`, usually `/home/user/claude-video-journal` (look for it with `ls -d /home/user/claude-video-journal ~/claude-video-journal`). If it is not there, ask the main session to attach it (add_repo with push access, then clone it).
    - `videos/*.md` — one card per video: topic, length, hook, timeline of editing devices with seconds, each version and the owner's feedback on it (verbatim quotes), final status.
    - `metrics/*.md` — Instagram numbers per published video: views, reach, average watch time, % watched to the end, retention graph notes (where people drop off), likes, saves, shares, comments, follows.
 2. **The rules** — `~/.claude/skills/video-edit-style/SKILL.md` (brand, approved devices, past corrections).
