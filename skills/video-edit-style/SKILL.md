@@ -64,6 +64,19 @@ two-person podcast cut, interview cut, Forbes Podcast cut, AI/science explainer)
   No other bright colours. Never two different accent colours in one video.
 - If the font is missing, install it (install.sh step) rather than falling back to another font.
 
+## B-roll sources
+
+1. The owner's own footage, if they send any (nature, water, expeditions): use it first.
+2. **Pixabay** (free stock, commercial use, no attribution): `https://pixabay.com/api/videos/?key=$PIXABAY_API_KEY&q=...`
+   and `https://pixabay.com/api/?key=$PIXABAY_API_KEY&q=...&image_type=photo`; files come from `cdn.pixabay.com`.
+   The key is the environment variable `PIXABAY_API_KEY` (set by the owner in the environment settings);
+   never print it, never write it into files or logs.
+3. **NASA Image and Video Library** (no key, mostly public domain): `https://images-api.nasa.gov/search?q=...&media_type=video|image`,
+   assets on `images-assets.nasa.gov`. Strong for Earth from space, oceans, ice, climate. Check each item's
+   rights note; do not use NASA logos or imply endorsement.
+4. Prefer vertical or easily croppable shots, calm and premium-looking (slow camera moves, natural light),
+   no stock clichés (people pointing at screens, cheesy smiles). Grade B-roll to sit with the main footage.
+
 ## Corrections (owner's feedback, newest last)
 
 ### 2026-12-12 — feedback on draft_v1 / draft_v2 (nanoplastic & ageing video)
