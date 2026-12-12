@@ -81,7 +81,7 @@ two-person podcast cut, interview cut, Forbes Podcast cut, AI/science explainer)
 - Every video has a card in the private repo `voitkevichek/claude-video-journal` (`videos/*.md`): source range, hook, timeline of devices with seconds, each version, the owner's feedback **verbatim**, what was approved / rejected.
 - After sending a version, update the card. After the owner's feedback, add it verbatim and mark approved / rejected. When the owner sends Instagram statistics, save them in `metrics/` from `metrics/_template.md`.
 - In a new session, attach the journal first (add_repo with push access, clone to `/home/user/claude-video-journal`).
-- Run the `edit-analyst` agent after a feedback round, when new statistics arrive, and before planning a new video. Apply its proposed rule changes only after the owner approves them.
+- Run the `edit-analyst` agent after a feedback round, when new statistics arrive, and before planning a new video. It keeps `decisions.md` (every approved / rejected / requested point with a quote, plus a scoreboard of devices) and writes `reports/YYYY-MM-DD-edit-analysis.md` in the journal, then pushes the journal. Apply its proposed rule changes here only after the owner approves them.
 - Never put metrics or feedback quotes into this public repo.
 
 ## Using other style skills (talking-head-edit-style by Sergienko)
