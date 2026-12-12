@@ -11,7 +11,7 @@ description: >-
 
 ## Who the videos are for
 
-Instagram account of an RОО: a public (non-profit) organisation working on ecology, environmental
+Instagram account of РОО: a public (non-profit) organisation working on ecology, environmental
 protection, water resources and climate change research. The job is quality eco content that:
 - sparks interest;
 - explains complex processes in plain language;
