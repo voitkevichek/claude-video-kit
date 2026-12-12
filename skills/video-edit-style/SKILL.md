@@ -97,3 +97,10 @@ two-person podcast cut, interview cut, Forbes Podcast cut, AI/science explainer)
    - 30–60 ms audio crossfades at every cut, so the audio join is not audible either.
 4. **Graphics were too colourful.** draft_v2 used mint + amber accents; the brand allows one
    accent only (sand-gold, see Brand). Panels dark and calm, typography does the work.
+
+### 2026-12-12 — my own lessons while cutting the first 9:16 reels
+- **Retakes hide inside stretched words.** draft_v1 kept a false start ("То есть то, что раньше было растянуто на то…" then a restart). Whisper and MFA smeared it into one very long word. Before cutting, look for words longer than ~1 s or odd gaps, and re-transcribe that window on its own to catch restarts.
+- **Vertical layout from a 16:9 talking head.** Crop around the face (face centre at x 540, eyes around y 750–850). Top graphics must end above the hairline (about y 600) and never cover the eyes; if a list does not fit, make it compact (label 24 px, items about 36 px) on a dark 60–70% panel. Captions sit at about y 1300, below the face, above Instagram's bottom UI.
+- **Wide shots upscale badly.** Zoom a 1080p wide shot to at most ~1.25× for 9:16; past that it gets soft.
+- **Clips must stand alone.** When cutting a fragment, drop sentences that point at something cut out ("Именно тогда…"), or cut straight to the list.
+- **On-screen text uses the correct form** even if the speaker misspoke (теломер, митохондрий), and mention such fixes to the owner.
