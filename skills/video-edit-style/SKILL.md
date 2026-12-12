@@ -113,3 +113,9 @@ two-person podcast cut, interview cut, Forbes Podcast cut, AI/science explainer)
 - **Captions: sentence case, not caps, smaller** (about 50–56 px), key word in gold.
 - **No quick flashes.** Never show the speaker (or any shot) for ~1 s between two B-roll clips; every shot at least ~2 s. Merge neighbouring B-roll or keep the speaker on screen longer.
 - Font, gold colour and shadow are approved.
+
+### 2026-12-12 — feedback on reel1 v2
+- **Approved:** the blurred "focus card" (speaker blurs, one key statement in the middle, captions hidden) — a good device for the main idea. Small outlined word chips at the top look good.
+- **Don't duplicate captions** while chips or a focus card show the same words: hide the captions for that moment.
+- **Overlays end at a cut.** When the shot changes to B-roll, top chips/labels from the speaker shot must disappear; bring them back on the speaker shot if needed (e.g. for the strike-through).
+- The owner likes **applique (paper cut-out / collage) animation**; offer it for key moments.
