@@ -104,3 +104,12 @@ two-person podcast cut, interview cut, Forbes Podcast cut, AI/science explainer)
 - **Wide shots upscale badly.** Zoom a 1080p wide shot to at most ~1.25× for 9:16; past that it gets soft.
 - **Clips must stand alone.** When cutting a fragment, drop sentences that point at something cut out ("Именно тогда…"), or cut straight to the list.
 - **On-screen text uses the correct form** even if the speaker misspoke (теломер, митохондрий), and mention such fixes to the owner.
+
+### 2026-12-12 — feedback on the first 9:16 reels (reel1)
+- **Picture was out of sync with the sound (my bug).** The speaker video had no trim, so every piece played from the start of the source. Always pass `trimBefore` (Remotion 4: `startFrom` is the old name) and, before sending, check sync: compare a rendered frame with the source frame at the expected time.
+- **Speaker must be centred in the frame.** Check a still from every segment of the final file, not only the layout preview.
+- **Hook text too big and over the face; too much text at once.** One short phrase, smaller, in free space (above the head or on B-roll). One focal point per moment.
+- **No second row of "subtitles" at the top.** A centred headline repeating the speech reads like double captions and does not highlight anything. Highlight key facts with other devices (see the plan in the reel1 rework): keyword callouts, text behind the speaker, myth → fact strike-through, picture-in-picture cards, number counters.
+- **Captions: sentence case, not caps, smaller** (about 50–56 px), key word in gold.
+- **No quick flashes.** Never show the speaker (or any shot) for ~1 s between two B-roll clips; every shot at least ~2 s. Merge neighbouring B-roll or keep the speaker on screen longer.
+- Font, gold colour and shadow are approved.
