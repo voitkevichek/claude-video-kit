@@ -31,6 +31,9 @@ UV="$(command -v uv || echo "$BIN/uv")"
 mkdir -p "$SK/whisper-transcribe"
 cp "$KIT/skills/whisper-transcribe/SKILL.md" "$SK/whisper-transcribe/SKILL.md"
 
+# Owner's editing style and recorded corrections (keep the live copy in the kit repo)
+ln -sfn "$KIT/skills/video-edit-style" "$SK/video-edit-style"
+
 # ---------------------------------------------------------------------------
 log "claude-shorts (long video -> vertical shorts)"
 S="$SK/shorts"
