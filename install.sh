@@ -38,7 +38,7 @@ SRC="$HOME/.claude/skill-sources/reels-by-sergienko"
 if [ -d "$SRC/.git" ]; then git -C "$SRC" pull -q --ff-only || true
 else mkdir -p "$(dirname "$SRC")"; GIT_LFS_SKIP_SMUDGE=1 git clone -q --depth 1 https://github.com/nettcom8-ui/reels-by-sergienko "$SRC" || true; fi
 [ -d "$SRC/talking-head-edit-style" ] && ln -sfn "$SRC/talking-head-edit-style" "$SK/talking-head-edit-style"
-# agents (edit-analyst)
+# agents (edit-analyst, edit-reviewer)
 mkdir -p "$HOME/.claude/agents"
 for f in "$KIT"/agents/*.md; do ln -sfn "$f" "$HOME/.claude/agents/$(basename "$f")"; done
 
