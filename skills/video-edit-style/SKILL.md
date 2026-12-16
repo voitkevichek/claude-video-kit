@@ -42,7 +42,7 @@ two-person podcast cut, interview cut, Forbes Podcast cut, AI/science explainer)
   above the bottom UI zone): 1–3 words at a time, bold sans-serif, often ALL CAPS;
   the key word in each phrase highlighted in the accent colour (see Brand below).
   Interview style variant: sentence case serif, 2 lines, white with soft shadow.
-- **Top headline for key facts:** big ALL-CAPS title at the top of the frame with the number or
+- **Top headline for key facts** (rejected for reels, see "Reels rules" 2): big ALL-CAPS title at the top of the frame with the number or
   term ("231 915 ЧАСТИЦ", "ДО 98% В ЛАБОРАТОРИИ", "ЛОВУШКА ДЛЯ ПЛАСТИКА", "ИЗВЛЕЧЬ НАНОПЛАСТИК?").
 - **B-roll on key words:** full-screen or half-screen images/footage illustrating the word
   (bacteria, chewing gum, birds, history), often with the caption kept over them.
@@ -56,7 +56,7 @@ two-person podcast cut, interview cut, Forbes Podcast cut, AI/science explainer)
   `~/.local/share/fonts/montserrat`, family name `Montserrat`, variable weight).
 - **Headlines:** Montserrat ExtraBold (800), ALL CAPS.
 - **Longer supporting text** (anything besides headlines and captions, when there is a lot of it): Montserrat Medium (500).
-- **Captions:** Montserrat ExtraBold (800), ALL CAPS, 2 lines max, centered: white `#FCFCFC` text, the
+- **Captions:** Montserrat ExtraBold (800), ALL CAPS (for reels: sentence case, see "Reels rules"), 2 lines max, centered: white `#FCFCFC` text, the
   highlighted words in warm sand-gold `#E8C894`.
 - **Text shadow** (captions and headlines): soft dark drop shadow, no outline, no box:
   `0 4px 18px rgba(0,0,0,0.55), 0 1px 3px rgba(0,0,0,0.45)`. The text must read on any background.
@@ -131,4 +131,26 @@ Worth borrowing (still check with the owner when it changes the look): retake de
 - **Approved:** the blurred "focus card" (speaker blurs, one key statement in the middle, captions hidden) — a good device for the main idea. Small outlined word chips at the top look good.
 - **Don't duplicate captions** while chips or a focus card show the same words: hide the captions for that moment.
 - **Overlays end at a cut.** When the shot changes to B-roll, top chips/labels from the speaker shot must disappear; bring them back on the speaker shot if needed (e.g. for the strike-through).
-- The owner likes **applique (paper cut-out / collage) animation**; offer it for key moments.
+- The owner likes **applique (paper cut-out / collage) animation**; offer it for key moments (for reels: see "Reels rules" 6).
+
+## Reels rules (Instagram 9:16), approved by the owner 2026-12-16
+
+These 9 rules apply to **reels only** (vertical Instagram videos). They override anything above
+for reels. Other formats (YouTube long videos, Shorts and others) get their own rules; do not
+apply these to them unless the owner says so.
+
+1. **Captions:** Montserrat ExtraBold, sentence case (not caps), 48–56 px, up to 2 lines, key word
+   in gold #E8C894, the current word highlighted.
+2. **No top headline that repeats the speech.** Highlight key facts with word chips above the
+   head, a focus card or a myth → fact strike-through.
+3. **One text layer at a time.** At any moment only one text element is on screen: hook, chips,
+   focus card or captions. While other text shows, captions are hidden.
+4. **Check every shot change before sending:** overlays from the previous shot are gone, no shot
+   is shorter than ~2 s, a cut to B-roll is soft (~0.3 s blur), a cut on the same shot is hidden.
+5. **Self-check before sending:** a still from every segment (speaker centred), a rendered frame
+   compared with the source at the same time (sync), the finished cut transcribed again (retakes).
+6. **Applique animation:** the owner likes it, but decide per reel (rejected for reel1); offer it
+   as a 5–6 s test first, never straight into a version.
+7. **Approved devices:** thin gold line animation, text appearing out of blur, soft transitions.
+8. **Do not offer** picture-in-picture or a progress bar unless the owner asks for them.
+9. **Task format:** if a request could mean one video or several, ask before editing.
