@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<style>
+@page { size: 90mm 60mm; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #050C17; }
+body { font-family: 'Inter', sans-serif; -webkit-font-smoothing: antialiased; }
+.card { position: relative; width: 90mm; height: 60mm; overflow: hidden; background: #050C17; color: #fff;
+        page-break-after: always; break-after: page; }
+.card + .card { margin-top: 0; }
+
+/* фон: горизонт Земли, приглушённый слева */
+.earth { position: absolute; inset: 0; background: url(bg_src.png) no-repeat; -webkit-mask-image: linear-gradient(180deg, transparent 0, transparent var(--fade,12mm), #000 calc(var(--fade,12mm) + 10mm)); }
+.shade { position: absolute; inset: 0; }
+
+/* сетка: обрез 85×55 (вылет 2.5 мм), поле 5.5 мм от обреза */
+.l { position: absolute; left: 8mm; }
+.r { position: absolute; right: 8mm; }
+
+.eyebrow { font-family: 'Inter'; font-weight: 500; font-size: 4.6pt; letter-spacing: .2em; text-transform: uppercase;
+           color: rgba(214,232,255,.62); line-height: 1.5; }
+.eyebrow .dash { display: inline-block; width: 5mm; height: .25mm; background: #7CC4FF; vertical-align: middle; margin-right: 2mm; position: relative; top: -.15mm; }
+.title { font-family: 'Inter Display'; font-weight: 600; font-size: 14.5pt; line-height: 1.06; letter-spacing: -.012em; }
+.title .thin { font-weight: 300; color: rgba(255,255,255,.78); }
+.rule { position: absolute; left: 8mm; right: 8mm; height: .18mm; background: linear-gradient(90deg, rgba(255,255,255,.28), rgba(255,255,255,.08)); }
+
+.contacts { display: grid; grid-template-columns: 11mm auto; row-gap: 1.55mm; align-items: baseline; }
+.contacts .k { font-family: 'Inter'; font-weight: 600; font-size: 4.2pt; letter-spacing: .2em; text-transform: uppercase; color: #7CC4FF; }
+.contacts .v { font-family: 'Inter'; font-weight: 400; font-size: 7.4pt; letter-spacing: .01em; color: #F2F6FB; font-feature-settings: "tnum" 1; }
+
+.qr { position: absolute; background: #fff; border-radius: 1.1mm; padding: 1.3mm; }
+.qr img { display: block; width: 100%; height: 100%; }
+.qr-cap { font-family: 'Inter'; font-weight: 500; font-size: 3.9pt; letter-spacing: .2em; text-transform: uppercase; color: rgba(214,232,255,.55); text-align: center; }
+
+.name { font-family: 'Inter Display'; font-weight: 600; font-size: 15pt; line-height: 1.04; letter-spacing: -.012em; }
+.org { font-family: 'Inter Display'; font-weight: 600; font-size: 7.2pt; line-height: 1.15; letter-spacing: -.003em; }
+
+.poster { position: absolute; border-radius: 1mm; overflow: hidden; box-shadow: 0 0 0 .15mm rgba(255,255,255,.18); }
+.poster img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.desc { font-family: 'Inter'; font-weight: 400; font-size: 6pt; line-height: 1.42; color: rgba(230,238,248,.78); }
+.handle { font-family: 'Inter'; font-weight: 500; font-size: 7.2pt; color: #fff; display: flex; align-items: center; gap: 1.6mm; }
+
+/* печатные метки (только для превью) */
+.marks .trim { position: absolute; left: 2.5mm; top: 2.5mm; right: 2.5mm; bottom: 2.5mm; outline: .2mm dashed rgba(0,255,255,.8); }
+</style></head>
+<body>
+
+<!-- 1. ЛИЦЕВАЯ, ОБЩАЯ (RU) -->
+<section class="card" id="front">
+  <div class="earth" style="background-size:165mm auto; background-position:-38mm 9mm; --fade:9mm"></div>
+  <div class="shade" style="background:
+      linear-gradient(180deg, #050C17 0%, rgba(5,12,23,0) 42%, rgba(5,12,23,.45) 100%),
+      linear-gradient(90deg, rgba(5,12,23,.85) 0%, rgba(5,12,23,.35) 45%, rgba(5,12,23,0) 70%);"></div>
+
+  <div class="l eyebrow" style="top:8.6mm"><span class="dash"></span>Республиканское общественное объединение</div>
+  <div class="l title" style="top:13.4mm">Центр мониторинга<br><span class="thin">экологии и климата</span></div>
+
+  <div class="rule" style="top:36.2mm"></div>
+  <div class="l contacts" style="top:39.4mm">
+    <div class="k">Тел.</div><div class="v">+7 701 733 2109</div>
+    <div class="k">Сайт</div><div class="v">climateresearch.kz</div>
+    <div class="k">Почта</div><div class="v">info@climateresearch.kz</div>
+  </div>
+  <div class="qr" style="right:8mm; top:39mm; width:13.2mm; height:13.2mm"><img src="qr_ru.svg"></div>
+</section>
+
+<!-- 2. ЛИЦЕВАЯ, ИМЕННАЯ -->
+<section class="card" id="front-name">
+  <div class="earth" style="background-size:165mm auto; background-position:-38mm 9mm; --fade:9mm"></div>
+  <div class="shade" style="background:
+      linear-gradient(180deg, #050C17 0%, rgba(5,12,23,0) 42%, rgba(5,12,23,.45) 100%),
+      linear-gradient(90deg, rgba(5,12,23,.85) 0%, rgba(5,12,23,.35) 45%, rgba(5,12,23,0) 70%);"></div>
+
+  <div class="l org" style="top:8.4mm">Центр мониторинга<br>экологии и климата</div>
+  <div class="r eyebrow" style="top:8.6mm; text-align:right">Республиканское<br>общественное объединение</div>
+
+  <div class="l name" style="top:20.6mm">Дюсембаева<br>Алмагуль</div>
+
+  <div class="rule" style="top:36.2mm"></div>
+  <div class="l contacts" style="top:39.4mm">
+    <div class="k">Тел.</div><div class="v">+7 707 358 6750</div>
+    <div class="k">Сайт</div><div class="v">climateresearch.kz</div>
+    <div class="k">Почта</div><div class="v">info@climateresearch.kz</div>
+  </div>
+  <div class="qr" style="right:8mm; top:39mm; width:13.2mm; height:13.2mm"><img src="qr_ru.svg"></div>
+</section>
+
+<!-- 3. ОБОРОТ: ФИЛЬМ -->
+<section class="card" id="back">
+  <div class="earth" style="background-size:165mm auto; background-position:-55mm 10mm; --fade:10mm; opacity:.95"></div>
+  <div class="shade" style="background:
+      linear-gradient(180deg, #050C17 0%, rgba(5,12,23,.15) 50%, rgba(5,12,23,.55) 100%),
+      linear-gradient(90deg, rgba(5,12,23,.2) 0%, rgba(5,12,23,0) 50%, rgba(5,12,23,.5) 100%);"></div>
+
+  <div class="poster" style="left:8mm; top:8.6mm; width:31mm; height:17.4mm"><img src="poster.png"></div>
+
+  <div class="eyebrow" style="position:absolute; left:44mm; top:8.6mm; letter-spacing:.14em"><span class="dash" style="width:3.5mm"></span>Научно-популярный фильм</div>
+  <div class="title" style="position:absolute; left:44mm; top:12.6mm; font-size:13pt">Нанопластик.<br><span class="thin">Угроза жизни</span></div>
+
+  <div class="rule" style="top:36.2mm"></div>
+  <div class="desc" style="position:absolute; left:8mm; top:39.3mm; width:58mm">
+    В фильме представлены научные данные<br>о&nbsp;масштабах и&nbsp;последствиях загрязнения<br>микро- и&nbsp;нанопластиком
+  </div>
+  <div class="handle" style="position:absolute; left:8mm; top:49.4mm">
+    <svg width="9" height="7" viewBox="0 0 24 17" style="width:3.4mm;height:2.5mm"><rect x=".75" y=".75" width="22.5" height="15.5" rx="4" fill="none" stroke="#7CC4FF" stroke-width="1.5"/><path d="M9.5 5v7l6-3.5z" fill="#7CC4FF"/></svg>
+    @climateresearch
+  </div>
+  <div class="qr" style="right:8mm; top:39mm; width:13.2mm; height:13.2mm"><img src="qr_site.svg"></div>
+</section>
+
+</body></html>
