@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<style>
+@font-face { font-family: 'PT Serif'; font-weight: 400; src: url(fonts/PTSerif-Regular.ttf); }
+@font-face { font-family: 'PT Serif'; font-weight: 700; src: url(fonts/PTSerif-Bold.ttf); }
+@page { size: 90mm 60mm; margin: 0; }
+@media screen { .card { margin-bottom: 12px; } }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #fff; }
+body { font-family: 'Inter', sans-serif; -webkit-font-smoothing: antialiased; }
+:root { --ink: #11243A; --grey: #5E6B7A; --line: #D9DEE4; }
+.card { position: relative; width: 90mm; height: 60mm; overflow: hidden; background: #FFFFFF; color: var(--ink);
+        page-break-after: always; break-after: page; }
+
+/* «полосы потепления»: каждая полоса — средняя температура года, от холодных к тёплым */
+.stripes { position: absolute; left: 0; right: 0; background: url(stripes.svg) 0 0 / 100% 100% no-repeat; }
+
+.l { position: absolute; left: 8mm; }
+.r { position: absolute; right: 8mm; }
+
+.eyebrow { font-weight: 600; font-size: 4.4pt; letter-spacing: .19em; text-transform: uppercase; color: var(--grey); line-height: 1.5; }
+.serif { font-family: 'PT Serif', serif; font-weight: 700; letter-spacing: -.005em; }
+.title { font-size: 15.5pt; line-height: 1.08; }
+.name  { font-size: 17pt; line-height: 1.05; }
+.org   { font-size: 7.6pt; line-height: 1.2; }
+.lead  { font-weight: 600; font-size: 8.4pt; letter-spacing: .01em; font-feature-settings: "tnum" 1; }
+.row   { font-weight: 400; font-size: 6.9pt; color: var(--ink); margin-top: 1.1mm; letter-spacing: .005em; }
+.row b { font-weight: 600; font-size: 4.1pt; letter-spacing: .2em; color: var(--grey); text-transform: uppercase; display: inline-block; width: 9.5mm; }
+
+.qr img { display: block; width: 100%; height: 100%; }
+.hair { position: absolute; height: .2mm; background: var(--line); }
+.poster { position: absolute; overflow: hidden; }
+.poster img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.desc { font-size: 6pt; line-height: 1.45; color: var(--grey); }
+</style></head>
+<body>
+
+<!-- 1. ЛИЦЕВАЯ, ОБЩАЯ -->
+<section class="card" id="front">
+  <div class="l eyebrow" style="top:8.6mm">Республиканское общественное объединение</div>
+  <div class="l serif title" style="top:12.6mm">Центр мониторинга<br>экологии и климата</div>
+
+  <div class="hair" style="left:8mm; width:6mm; top:28.6mm; background: var(--ink); height:.35mm"></div>
+  <div class="l" style="top:33.2mm">
+    <div class="lead">+7 701 733 2109</div>
+    <div class="row" style="margin-top:1.6mm"><b>Сайт</b>climateresearch.kz</div>
+    <div class="row"><b>Почта</b>info@climateresearch.kz</div>
+  </div>
+  <div class="r qr" style="top:32.6mm; width:15mm; height:15mm"><img src="qr_ru.svg"></div>
+
+  <div class="stripes" style="top:51.6mm; bottom:0"></div>
+</section>
+
+<!-- 2. ЛИЦЕВАЯ, ИМЕННАЯ -->
+<section class="card" id="front-name">
+  <div class="l serif org" style="top:8.4mm">Центр мониторинга экологии и климата</div>
+  <div class="l eyebrow" style="top:12.2mm; font-size:4pt">Республиканское общественное объединение</div>
+
+  <div class="l serif name" style="top:19.4mm">Дюсембаева<br>Алмагуль</div>
+
+  <div class="l" style="top:36.4mm">
+    <div class="lead">+7 707 358 6750</div>
+    <div class="row" style="margin-top:1.4mm"><b>Сайт</b>climateresearch.kz</div>
+    <div class="row"><b>Почта</b>info@climateresearch.kz</div>
+  </div>
+  <div class="r qr" style="top:32.6mm; width:15mm; height:15mm"><img src="qr_ru.svg"></div>
+
+  <div class="stripes" style="top:51.6mm; bottom:0"></div>
+</section>
+
+<!-- 3. ОБОРОТ: ФИЛЬМ -->
+<section class="card" id="back">
+  <div class="stripes" style="top:0; height:8.4mm"></div>
+
+  <div class="poster" style="left:8mm; top:14.6mm; width:30mm; height:16.9mm"><img src="poster.png"></div>
+  <div class="eyebrow" style="position:absolute; left:42.5mm; top:14.8mm; letter-spacing:.15em">Научно-популярный фильм</div>
+  <div class="serif title" style="position:absolute; left:42.5mm; top:18.6mm; font-size:13.5pt">Нанопластик.<br>Угроза жизни</div>
+
+  <div class="hair" style="left:8mm; right:8mm; top:35.8mm"></div>
+  <div class="desc" style="position:absolute; left:8mm; top:38.8mm; width:56mm">
+    В фильме представлены научные данные<br>о&nbsp;масштабах и&nbsp;последствиях загрязнения<br>микро- и&nbsp;нанопластиком
+  </div>
+  <div style="position:absolute; left:8mm; top:49mm; display:flex; align-items:center; gap:1.6mm; font-weight:600; font-size:7pt">
+    <svg viewBox="0 0 24 17" style="width:3.4mm;height:2.5mm"><rect x=".75" y=".75" width="22.5" height="15.5" rx="4" fill="none" stroke="#11243A" stroke-width="1.6"/><path d="M9.5 5v7l6-3.5z" fill="#11243A"/></svg>
+    @climateresearch
+  </div>
+  <div class="r qr" style="top:38.4mm; width:13.5mm; height:13.5mm"><img src="qr_site.svg"></div>
+</section>
+
+</body></html>
