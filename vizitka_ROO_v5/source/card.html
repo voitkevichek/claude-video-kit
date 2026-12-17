@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<style>
+@page { size: 90mm 60mm; margin: 0; }
+@media screen { .card { margin-bottom: 12px; } }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #fff; }
+body { font-family: 'Inter', sans-serif; -webkit-font-smoothing: antialiased; }
+:root { --g: #0D4A38; --g2: #13644B; --lime: #C6EE5A; --paper: #F2F3EE; --ink: #0F1D17; --mute: #6B776F; }
+.card { position: relative; width: 90mm; height: 60mm; overflow: hidden; page-break-after: always; break-after: page; }
+.light { background: var(--paper); color: var(--ink); }
+.green { background: var(--g); color: #fff; }
+.dots { position: absolute; inset: 0; background-image: radial-gradient(circle, rgba(15,29,23,.16) .17mm, transparent .2mm); background-size: 2.5mm 2.5mm; background-position: .75mm .75mm; }
+.green .dots { background-image: radial-gradient(circle, rgba(255,255,255,.13) .17mm, transparent .2mm); }
+.a { position: absolute; }
+.mono { font-family: 'JetBrains Mono', monospace; font-weight: 500; font-size: 4.3pt; letter-spacing: .04em; text-transform: uppercase; }
+.mark { background: var(--g); color: #fff; display: flex; flex-direction: column; justify-content: space-between; padding: 1.5mm 1.6mm; }
+.mark b { font-family: 'Inter Display'; font-weight: 800; font-size: 9pt; line-height: .92; letter-spacing: -.03em; }
+.mark i { display: block; width: 1.6mm; height: 1.6mm; background: var(--lime); }
+.big { font-family: 'Inter Display'; font-weight: 800; letter-spacing: -.035em; line-height: .96; }
+.big em { font-style: normal; color: var(--g2); }
+.cols { display: grid; grid-template-columns: 21mm 23.5mm 1fr; column-gap: 2mm; }
+.cols .k { color: var(--mute); margin-bottom: .9mm; }
+.cols .v { font-weight: 600; font-size: 6.1pt; letter-spacing: -.01em; white-space: nowrap; font-feature-settings: "tnum" 1; }
+.qr { background: #fff; padding: 1.1mm; }
+.qr img { display: block; width: 100%; height: 100%; }
+.rule { position: absolute; left: 8mm; right: 8mm; height: .25mm; background: var(--ink); }
+</style></head>
+<body>
+
+<!-- 1. ЛИЦЕВАЯ, ОБЩАЯ -->
+<section class="card light" id="front">
+  <div class="dots"></div>
+  <div class="a mark" style="left:8mm; top:8mm; width:14mm; height:14mm"><b>ЦМ<br>ЭиК</b><i></i></div>
+  <div class="a mono" style="left:24.5mm; top:7.9mm; line-height:1.68; color: var(--mute)">
+    <span style="color:var(--ink)">Республиканское<br>общественное объединение</span><br>01 — Мониторинг<br>02 — Экология<br>03 — Климат
+  </div>
+  <div class="a qr" style="right:8mm; top:8mm; width:14mm; height:14mm; box-shadow: 0 0 0 .2mm rgba(15,29,23,.15)"><img src="qr_ru.svg"></div>
+
+  <div class="a big" style="left:7.6mm; top:25.6mm; font-size:17.5pt">Центр мониторинга<br>экологии <em>и климата</em></div>
+
+  <div class="rule" style="top:42mm"></div>
+  <div class="a cols" style="left:8mm; right:8mm; top:44mm">
+    <div><div class="mono k">Телефон</div><div class="v">+7 701 733 2109</div></div>
+    <div><div class="mono k">Сайт</div><div class="v">climateresearch.kz</div></div>
+    <div><div class="mono k">Почта</div><div class="v">info@climateresearch.kz</div></div>
+  </div>
+  </section>
+
+<!-- 2. ЛИЦЕВАЯ, ИМЕННАЯ -->
+<section class="card light" id="front-name">
+  <div class="dots"></div>
+  <div class="a mark" style="left:8mm; top:8mm; width:14mm; height:14mm"><b>ЦМ<br>ЭиК</b><i></i></div>
+  <div class="a" style="left:24.5mm; top:8.1mm">
+    <div style="font-family:'Inter Display'; font-weight:700; font-size:6.6pt; line-height:1.15; letter-spacing:-.01em">Центр мониторинга<br>экологии и климата</div>
+    <div class="mono" style="color:var(--mute); margin-top:1.4mm; font-size:3.8pt; line-height:1.5">Республиканское<br>общественное объединение</div>
+  </div>
+  <div class="a qr" style="right:8mm; top:8mm; width:14mm; height:14mm; box-shadow: 0 0 0 .2mm rgba(15,29,23,.15)"><img src="qr_ru.svg"></div>
+
+  <div class="a big" style="left:7.6mm; top:25.6mm; font-size:18.5pt">Дюсембаева<br><em>Алмагуль</em></div>
+
+  <div class="rule" style="top:42mm"></div>
+  <div class="a cols" style="left:8mm; right:8mm; top:44mm">
+    <div><div class="mono k">Телефон</div><div class="v">+7 707 358 6750</div></div>
+    <div><div class="mono k">Сайт</div><div class="v">climateresearch.kz</div></div>
+    <div><div class="mono k">Почта</div><div class="v">info@climateresearch.kz</div></div>
+  </div>
+</section>
+
+<!-- 3. ОБОРОТ: ФИЛЬМ -->
+<section class="card green" id="back">
+  <div class="dots"></div>
+  <div class="a mono" style="left:8mm; top:8.2mm; color: var(--lime)">● Научно-популярный фильм</div>
+  <div class="a mono" style="right:8mm; top:8.2mm; color: rgba(255,255,255,.55)">climateresearch.kz</div>
+
+  <div class="a big" style="left:7.6mm; top:12.6mm; font-size:19pt; color:#fff">Нанопластик.<br><span style="color:var(--lime)">Угроза жизни</span></div>
+
+  <div class="a" style="right:8mm; top:13.4mm; width:28mm; height:15.8mm; overflow:hidden; box-shadow: 0 0 0 .2mm rgba(255,255,255,.3)"><img src="poster.png" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+
+  <div class="rule" style="top:35.2mm; background: rgba(255,255,255,.35)"></div>
+  <div class="a" style="left:8mm; top:37.8mm; width:50mm; font-size:5.9pt; line-height:1.45; color: rgba(255,255,255,.82)">
+    В фильме представлены научные данные о&nbsp;масштабах и&nbsp;последствиях загрязнения микро- и&nbsp;нанопластиком
+  </div>
+  <div class="a" style="left:8mm; top:47.6mm; display:flex; align-items:center; gap:1.6mm; font-weight:600; font-size:7pt">
+    <svg viewBox="0 0 24 17" style="width:3.4mm;height:2.5mm"><rect x=".75" y=".75" width="22.5" height="15.5" rx="4" fill="none" stroke="#C6EE5A" stroke-width="1.6"/><path d="M9.5 5v7l6-3.5z" fill="#C6EE5A"/></svg>
+    @climateresearch
+  </div>
+  <div class="a qr" style="right:8mm; top:37.6mm; width:14mm; height:14mm"><img src="qr_site.svg"></div>
+</section>
+
+</body></html>
